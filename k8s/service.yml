@@ -1,14 +1,14 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: podinfo
-  namespace: demo
+  name: podinfo-diego
+  namespace: demo-diego
   labels:
-    app.kubernetes.io/name: podinfo
+    app.kubernetes.io/name: podinfo-diego
 spec:
   type: LoadBalancer
   selector:
-    app.kubernetes.io/name: podinfo
+    app.kubernetes.io/name: podinfo-diego
   ports:
     - name: http
       port: 80
